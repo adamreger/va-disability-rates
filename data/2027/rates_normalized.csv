@@ -1,0 +1,123 @@
+Year,Rating,Dependent_Group,Dependent_Status,Category,Added_Item,Monthly_Rate_USD,Has_Spouse,Parent_Count,Has_Child
+2027,10,All,All,Basic,,186.92,False,0,False
+2027,20,All,All,Basic,,369.5,False,0,False
+2027,30,No children,Veteran alone (no dependents),Basic,,572.36,False,0,False
+2027,40,No children,Veteran alone (no dependents),Basic,,824.49,False,0,False
+2027,50,No children,Veteran alone (no dependents),Basic,,1173.68,False,0,False
+2027,60,No children,Veteran alone (no dependents),Basic,,1486.68,False,0,False
+2027,30,No children,With spouse (no parents or children),Basic,,640.36,True,0,False
+2027,40,No children,With spouse (no parents or children),Basic,,915.49,True,0,False
+2027,50,No children,With spouse (no parents or children),Basic,,1286.68,True,0,False
+2027,60,No children,With spouse (no parents or children),Basic,,1622.68,True,0,False
+2027,30,No children,With spouse and 1 parent (no children),Basic,,694.36,True,1,False
+2027,40,No children,With spouse and 1 parent (no children),Basic,,988.49,True,1,False
+2027,50,No children,With spouse and 1 parent (no children),Basic,,1377.68,True,1,False
+2027,60,No children,With spouse and 1 parent (no children),Basic,,1731.68,True,1,False
+2027,30,No children,With spouse and 2 parents (no children),Basic,,748.36,True,2,False
+2027,40,No children,With spouse and 2 parents (no children),Basic,,1061.49,True,2,False
+2027,50,No children,With spouse and 2 parents (no children),Basic,,1468.68,True,2,False
+2027,60,No children,With spouse and 2 parents (no children),Basic,,1840.68,True,2,False
+2027,30,No children,With 1 parent (no spouse or children),Basic,,626.36,False,1,False
+2027,40,No children,With 1 parent (no spouse or children),Basic,,897.49,False,1,False
+2027,50,No children,With 1 parent (no spouse or children),Basic,,1264.68,False,1,False
+2027,60,No children,With 1 parent (no spouse or children),Basic,,1595.68,False,1,False
+2027,30,No children,With 2 parents (no spouse or children),Basic,,680.36,False,2,False
+2027,40,No children,With 2 parents (no spouse or children),Basic,,970.49,False,2,False
+2027,50,No children,With 2 parents (no spouse or children),Basic,,1355.68,False,2,False
+2027,60,No children,With 2 parents (no spouse or children),Basic,,1704.68,False,2,False
+2027,30,,,Added,Spouse receiving Aid and Attendance,62.0,,,
+2027,40,,,Added,Spouse receiving Aid and Attendance,83.0,,,
+2027,50,,,Added,Spouse receiving Aid and Attendance,105.0,,,
+2027,60,,,Added,Spouse receiving Aid and Attendance,125.0,,,
+2027,70,No children,Veteran alone (no dependents),Basic,,1873.55,False,0,False
+2027,80,No children,Veteran alone (no dependents),Basic,,2177.83,False,0,False
+2027,90,No children,Veteran alone (no dependents),Basic,,2447.34,False,0,False
+2027,100,No children,Veteran alone (no dependents),Basic,,4080.37,False,0,False
+2027,70,No children,With spouse (no parents or children),Basic,,2032.55,True,0,False
+2027,80,No children,With spouse (no parents or children),Basic,,2359.83,True,0,False
+2027,90,No children,With spouse (no parents or children),Basic,,2651.34,True,0,False
+2027,100,No children,With spouse (no parents or children),Basic,,4307.87,True,0,False
+2027,70,No children,With spouse and 1 parent (no children),Basic,,2159.55,True,1,False
+2027,80,No children,With spouse and 1 parent (no children),Basic,,2505.83,True,1,False
+2027,90,No children,With spouse and 1 parent (no children),Basic,,2815.34,True,1,False
+2027,100,No children,With spouse and 1 parent (no children),Basic,,4490.45,True,1,False
+2027,70,No children,With spouse and 2 parents (no children),Basic,,2286.55,True,2,False
+2027,80,No children,With spouse and 2 parents (no children),Basic,,2651.83,True,2,False
+2027,90,No children,With spouse and 2 parents (no children),Basic,,2979.34,True,2,False
+2027,100,No children,With spouse and 2 parents (no children),Basic,,4673.03,True,2,False
+2027,70,No children,With 1 parent (no spouse or children),Basic,,2000.55,False,1,False
+2027,80,No children,With 1 parent (no spouse or children),Basic,,2323.83,False,1,False
+2027,90,No children,With 1 parent (no spouse or children),Basic,,2611.34,False,1,False
+2027,100,No children,With 1 parent (no spouse or children),Basic,,4262.95,False,1,False
+2027,70,No children,With 2 parents (no spouse or children),Basic,,2127.55,False,2,False
+2027,80,No children,With 2 parents (no spouse or children),Basic,,2469.83,False,2,False
+2027,90,No children,With 2 parents (no spouse or children),Basic,,2775.34,False,2,False
+2027,100,No children,With 2 parents (no spouse or children),Basic,,4445.53,False,2,False
+2027,70,,,Added,Spouse receiving Aid and Attendance,146.0,,,
+2027,80,,,Added,Spouse receiving Aid and Attendance,166.0,,,
+2027,90,,,Added,Spouse receiving Aid and Attendance,188.0,,,
+2027,100,,,Added,Spouse receiving Aid and Attendance,208.66,,,
+2027,30,With children,Veteran with 1 child only (no spouse or parents),Basic,,617.36,False,0,True
+2027,40,With children,Veteran with 1 child only (no spouse or parents),Basic,,884.49,False,0,True
+2027,50,With children,Veteran with 1 child only (no spouse or parents),Basic,,1249.68,False,0,True
+2027,60,With children,Veteran with 1 child only (no spouse or parents),Basic,,1577.68,False,0,True
+2027,30,With children,With 1 child and spouse (no parents),Basic,,690.36,True,0,True
+2027,40,With children,With 1 child and spouse (no parents),Basic,,981.49,True,0,True
+2027,50,With children,With 1 child and spouse (no parents),Basic,,1370.68,True,0,True
+2027,60,With children,With 1 child and spouse (no parents),Basic,,1722.68,True,0,True
+2027,30,With children,"With 1 child, spouse, and 1 parent",Basic,,744.36,True,1,True
+2027,40,With children,"With 1 child, spouse, and 1 parent",Basic,,1054.49,True,1,True
+2027,50,With children,"With 1 child, spouse, and 1 parent",Basic,,1461.68,True,1,True
+2027,60,With children,"With 1 child, spouse, and 1 parent",Basic,,1831.68,True,1,True
+2027,30,With children,"With 1 child, spouse, and 2 parents",Basic,,798.36,True,2,True
+2027,40,With children,"With 1 child, spouse, and 2 parents",Basic,,1127.49,True,2,True
+2027,50,With children,"With 1 child, spouse, and 2 parents",Basic,,1552.68,True,2,True
+2027,60,With children,"With 1 child, spouse, and 2 parents",Basic,,1940.68,True,2,True
+2027,30,With children,With 1 child and 1 parent (no spouse),Basic,,671.36,False,1,True
+2027,40,With children,With 1 child and 1 parent (no spouse),Basic,,957.49,False,1,True
+2027,50,With children,With 1 child and 1 parent (no spouse),Basic,,1340.68,False,1,True
+2027,60,With children,With 1 child and 1 parent (no spouse),Basic,,1686.68,False,1,True
+2027,30,With children,With 1 child and 2 parents (no spouse),Basic,,725.36,False,2,True
+2027,40,With children,With 1 child and 2 parents (no spouse),Basic,,1030.49,False,2,True
+2027,50,With children,With 1 child and 2 parents (no spouse),Basic,,1431.68,False,2,True
+2027,60,With children,With 1 child and 2 parents (no spouse),Basic,,1795.68,False,2,True
+2027,30,,,Added,Each additional child under age 18,33.0,,,
+2027,40,,,Added,Each additional child under age 18,45.0,,,
+2027,50,,,Added,Each additional child under age 18,56.0,,,
+2027,60,,,Added,Each additional child under age 18,67.0,,,
+2027,30,,,Added,Each additional child over age 18 in a qualifying school program,109.0,,,
+2027,40,,,Added,Each additional child over age 18 in a qualifying school program,146.0,,,
+2027,50,,,Added,Each additional child over age 18 in a qualifying school program,182.0,,,
+2027,60,,,Added,Each additional child over age 18 in a qualifying school program,219.0,,,
+2027,70,With children,Veteran with child only (no spouse or parents),Basic,,1979.55,False,0,True
+2027,80,With children,Veteran with child only (no spouse or parents),Basic,,2298.83,False,0,True
+2027,90,With children,Veteran with child only (no spouse or parents),Basic,,2583.34,False,0,True
+2027,100,With children,Veteran with child only (no spouse or parents),Basic,,4232.51,False,0,True
+2027,70,With children,With 1 child and spouse (no parents),Basic,,2148.55,True,0,True
+2027,80,With children,With 1 child and spouse (no parents),Basic,,2492.83,True,0,True
+2027,90,With children,With 1 child and spouse (no parents),Basic,,2801.34,True,0,True
+2027,100,With children,With 1 child and spouse (no parents),Basic,,4474.47,True,0,True
+2027,70,With children,"With 1 child, spouse, and 1 parent",Basic,,2275.55,True,1,True
+2027,80,With children,"With 1 child, spouse, and 1 parent",Basic,,2638.83,True,1,True
+2027,90,With children,"With 1 child, spouse, and 1 parent",Basic,,2965.34,True,1,True
+2027,100,With children,"With 1 child, spouse, and 1 parent",Basic,,4657.05,True,1,True
+2027,70,With children,"With 1 child, spouse, and 2 parents",Basic,,2402.55,True,2,True
+2027,80,With children,"With 1 child, spouse, and 2 parents",Basic,,2784.83,True,2,True
+2027,90,With children,"With 1 child, spouse, and 2 parents",Basic,,3129.34,True,2,True
+2027,100,With children,"With 1 child, spouse, and 2 parents",Basic,,4839.63,True,2,True
+2027,70,With children,With 1 child and 1 parent (no spouse),Basic,,2106.55,False,1,True
+2027,80,With children,With 1 child and 1 parent (no spouse),Basic,,2444.83,False,1,True
+2027,90,With children,With 1 child and 1 parent (no spouse),Basic,,2747.34,False,1,True
+2027,100,With children,With 1 child and 1 parent (no spouse),Basic,,4415.09,False,1,True
+2027,70,With children,With 1 child and 2 parents (no spouse),Basic,,2233.55,False,2,True
+2027,80,With children,With 1 child and 2 parents (no spouse),Basic,,2590.83,False,2,True
+2027,90,With children,With 1 child and 2 parents (no spouse),Basic,,2911.34,False,2,True
+2027,100,With children,With 1 child and 2 parents (no spouse),Basic,,4597.67,False,2,True
+2027,70,,,Added,Each additional child under age 18,79.0,,,
+2027,80,,,Added,Each additional child under age 18,90.0,,,
+2027,90,,,Added,Each additional child under age 18,101.0,,,
+2027,100,,,Added,Each additional child under age 18,113.04,,,
+2027,70,,,Added,Each additional child over age 18 in a qualifying school program,255.0,,,
+2027,80,,,Added,Each additional child over age 18 in a qualifying school program,292.0,,,
+2027,90,,,Added,Each additional child over age 18 in a qualifying school program,328.0,,,
+2027,100,,,Added,Each additional child over age 18 in a qualifying school program,365.14,,,
