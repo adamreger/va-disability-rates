@@ -2,7 +2,7 @@
 
 This repository provides **normalized datasets** of U.S. Department of Veterans Affairs (VA) disability compensation rates, along with the **scraping and normalization scripts** used to generate them.
 
-- **Coverage:** 2020 – 2026 (effective December 1 of the prior year)
+- **Coverage:** 2020 – 2027 (effective December 1 of the prior year)
 - **Format:** CSV (UTF-8, RFC 4180 compliant) with one row per (Year, Rating, Category, Dependent_Status / Added_Item)
 - **Extras:** Python scripts for scraping, normalization, and validation
 - **Source:** [VA Disability Compensation Rates](https://www.va.gov/disability/compensation-rates/veteran-rates/)
@@ -21,6 +21,9 @@ The VA publishes rates in multiple HTML tables, which can be cumbersome to work 
 ```
 va-disability-rates/
 ├─ data/
+│  ├─ 2027/
+│  │  ├─ rates_normalized.csv
+│  │  └─ README.md
 │  ├─ 2026/
 │  │  ├─ rates_normalized.csv
 │  │  └─ README.md
@@ -102,8 +105,8 @@ Run commands from the repository root. Each invocation scrapes one explicit sour
 ```bash
 python scripts/scrape_va_rates.py \
   --url "https://www.va.gov/disability/compensation-rates/veteran-rates/" \
-  --year 2026 \
-  --out data/2026/rates_normalized.csv \
+  --year 2027 \
+  --out data/2027/rates_normalized.csv \
   --debug \
   --write-readme
 ```
@@ -115,7 +118,7 @@ To preview the first five rows without writing files:
 ```bash
 python scripts/scrape_va_rates.py \
   --url "https://www.va.gov/disability/compensation-rates/veteran-rates/" \
-  --year 2026 \
+  --year 2027 \
   --preview 5
 ```
 
@@ -135,7 +138,7 @@ Load dataset into pandas and query 100% ratings:
 ```python
 import pandas as pd
 
-df = pd.read_csv("data/2025/rates_normalized.csv")
+df = pd.read_csv("data/2027/rates_normalized.csv")
 print(df[df["Rating"] == 100])
 ```
 
@@ -160,14 +163,14 @@ Run the same code checks locally:
 python -m pytest
 ruff check scripts tests
 ruff format --check scripts tests
-frictionless validate data/2026/rates_normalized.csv --schema schemas/rates_schema.json
+frictionless validate data/2027/rates_normalized.csv --schema schemas/rates_schema.json
 ```
 
 For the annual data update and review process, see [CONTRIBUTING.md](CONTRIBUTING.md#adding-or-correcting-a-year-of-data).
 
 ## Data Dictionary (per-year README)
 Inside each data/<year>/README.md:
-- Effective date (e.g., “Effective Dec 1, 2024 for 2025 rates”).
+- Effective date (e.g., “Effective Dec 1, 2026 for 2027 rates”).
 - Source URL(s).
 - Any manual adjustments or known caveats.
 - Row counts, quick summary stats, checksum (sha256).

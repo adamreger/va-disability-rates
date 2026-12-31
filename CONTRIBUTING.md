@@ -36,12 +36,12 @@ Run these commands from the repository root. Updates normally affect one rate ye
 
 1. Select the official VA source page for the year being updated. Check the page's effective date: `--year` labels the output and must match the rate year on that page.
 
-2. Preview the extraction. For example, when the source page covers 2026:
+2. Preview the extraction. For example, when the source page covers 2027:
 
 ```bash
 python scripts/scrape_va_rates.py \
   --url "https://www.va.gov/disability/compensation-rates/veteran-rates/" \
-  --year 2026 \
+  --year 2027 \
   --preview 5 \
   --debug
 ```
@@ -51,8 +51,8 @@ python scripts/scrape_va_rates.py \
 ```bash
 python scripts/scrape_va_rates.py \
   --url "https://www.va.gov/disability/compensation-rates/veteran-rates/" \
-  --year 2026 \
-  --out data/2026/rates_normalized.csv \
+  --year 2027 \
+  --out data/2027/rates_normalized.csv \
   --write-readme
 ```
 
@@ -60,7 +60,7 @@ The scraper installs Chromium through Playwright on first use. It replaces the s
 
 4. Validate the CSV using the command below. Review the source URL, effective date, row counts, ratings, and representative Basic and Added amounts against the source page. Schema validation checks structure and types; the source comparison checks the values.
 
-5. Review `git diff -- data/2026/` and `git status --short` to confirm the intended year's files changed. Newly created files appear in status and need to be reviewed directly before staging. Record any manual corrections in that year's `General Notes`.
+5. Review `git diff -- data/2027/` and `git status --short` to confirm the intended year's files changed. Newly created files appear in status and need to be reviewed directly before staging. Record any manual corrections in that year's `General Notes`.
 
 6. Update the root README's coverage and directory list when adding a new year. Run code checks, then include the source URL and validation results in the commit or pull request.
 
@@ -68,13 +68,13 @@ The scraper installs Chromium through Playwright on first use. It replaces the s
 
 Run the schema validation before committing:
 ```bash
-frictionless validate data/2026/rates_normalized.csv --schema schemas/rates_schema.json
+frictionless validate data/2027/rates_normalized.csv --schema schemas/rates_schema.json
 ```
 
 All files must pass validation (correct columns, no malformed data).
 
 ## Pull Request Guidelines
-* Use a clear title (e.g., `Add 2026 rates`)
+* Use a clear title (e.g., `Add 2027 rates`)
 * Reference the source VA URL in your PR description
 * Confirm validation passes in CI
 * Ensure tests, lint, formatting, and schema validation pass locally and in CI
@@ -87,7 +87,7 @@ All files must pass validation (correct columns, no malformed data).
 
 ## Coding Style
 * Python scripts should follow [PEP 8](https://peps.python.org/pep-0008/)
-* Use descriptive commit messages (imperative style: “Add 2026 dataset”)
+* Use descriptive commit messages (imperative style: “Add 2027 dataset”)
 * Keep CSVs clean: UTF-8 encoding, no extra BOM, header row required
 
 ## License
